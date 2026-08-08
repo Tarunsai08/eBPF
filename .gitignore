@@ -1,0 +1,5 @@
+bin/
+build/
+include/memx_kern.skel.h
+*.o
+*.bpf.o
